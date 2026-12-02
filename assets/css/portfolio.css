@@ -237,6 +237,10 @@
   gap: 0.5rem;
 }
 
+.site-focus .focus-item {
+  white-space: nowrap;
+}
+
 .project-logo-pair {
   display: grid;
   grid-template-columns: 1fr;
