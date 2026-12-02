@@ -252,6 +252,10 @@
   background: #fff;
 }
 
+.user-projects .project-logo-pair img.logo-wide {
+  max-height: 72px;
+}
+
 .other-work {
   clear: both;
   margin: 4rem 0 1rem;
